@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Sat, 28 Nov 2026 06:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 07:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -23,6 +23,18 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">14302640487</guid>
+            <link>https://www.dr.dk/lyd/p4aarhus/p4-weekend-oestjylland/p4-weekend-oestjylland-2026/soendag-29-november-2026-14302640487</link>
+            <title>Søndag 29. november 2026</title>
+            <description>I P4 Weekend Østjylland har vi god tid til at vågne, til at nyde musikken sammen og til at forstå, hvad der er sket i løbet af ugen - så du er klar til en dejlig fridag med familien.</description>
+            <pubDate>Sun, 29 Nov 2026 07:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>02:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="254881517" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c45380a2eb95301d5b7ba/8a94d24776c00e3fe18a9509adaacece8878119f7b0bb184bf2d108044414f3e"/>
+        </item>
         <item>
             <guid isPermalink="false">14302640486</guid>
             <link>https://www.dr.dk/lyd/p4aarhus/p4-weekend-oestjylland/p4-weekend-oestjylland-2026/loerdag-28-november-2026-14302640486</link>
@@ -334,18 +346,6 @@ Genudgivet RSS-feed.</description>
             <itunes:duration>02:57:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="254882093" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c45310a2eb95301d5b702/1a794b048c0bc66d64789cc42de8f5a72c63aff0d07f6220667a84eb741fcd50"/>
-        </item>
-        <item>
-            <guid isPermalink="false">14302640356</guid>
-            <link>https://www.dr.dk/lyd/p4aarhus/p4-weekend-oestjylland/p4-weekend-oestjylland-2026/loerdag-29-august-2026-14302640356</link>
-            <title>Lørdag 29. august 2026</title>
-            <description>I P4 Weekend Østjylland har vi god tid til at vågne, til at nyde musikken sammen og til at forstå, hvad der er sket i løbet af ugen - så du er klar til en dejlig fridag med familien.</description>
-            <pubDate>Sat, 29 Aug 2026 06:03:00 +0200</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>02:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="254881517" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c456eab1bc3f7580e1b0c/b4dc7e08bce62b703c793b995fe2eeacfed227b55ef94f10c72744e7ad0a4a7c"/>
         </item>
     </channel>
 </rss>
