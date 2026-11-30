@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Fri, 27 Nov 2026 16:05:00 +0100</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 16:05:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -23,6 +23,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">11802610491</guid>
+            <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/mandag-30-november-2026-11802610491</link>
+            <title>Mandag 30. november 2026</title>
+            <description>Hvordan vil et spansk regeringsskifte påvirke klimapolitik i Europa? Hvorfor er det så svært at få et tilhold fra en tidligere partner? Hvad er det for en regeringskonstellation, som svenskerne får nu?
+Dagens værter: Julie Hornbek Toft og Søren Carlsen.</description>
+            <pubDate>Mon, 30 Nov 2026 16:05:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:50:03</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="158496633" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a7f01242e60e1edf82e72a7/94099681117d7c5253a694ac6d51812d20493aec1b2233be6ab63bbe923b7495"/>
+        </item>
         <item>
             <guid isPermalink="false">11802610485</guid>
             <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/fredag-27-november-2026-11802610485</link>
@@ -1661,19 +1674,6 @@ Dagens værter: Julie Toft og Ole Brink.</description>
             <itunes:duration>01:50:02</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="158473018" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69d3cd33557f5615c5be5bf5/2d74629541d9b223a1d91d68504b52363643b82a794d49c382c3ab102302ae6a"/>
-        </item>
-        <item>
-            <guid isPermalink="false">11802610234</guid>
-            <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/torsdag-4-juni-2026-11802610234</link>
-            <title>Torsdag 4. juni 2026</title>
-            <description>Hvordan vil - og kan - Rusland sikre sig penge til andet end krig? Hvor realistisk er det, at Ukraine og Moldova bliver medlem af EU? Hvad foregår der i Socialdemokratiet?
-Værter: Ole Brink og Julie Toft.</description>
-            <pubDate>Thu, 04 Jun 2026 16:05:00 +0200</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:50:03</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="158483327" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69d3cd6f557f5615c5be5e59/2cc8e462ec0f651e338005957783c772e67d8020c25c134557314dcb5742104f"/>
         </item>
     </channel>
 </rss>
