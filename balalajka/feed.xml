@@ -9,7 +9,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Mon, 30 Nov 2026 16:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 16:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -24,6 +24,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">13332626492</guid>
+            <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/tirsdag-1-december-2026-13332626492</link>
+            <title>Tirsdag 1. december 2026</title>
+            <description>Verden er gået Balalajka! Lyt med, når Mads og Jens Malthe gør deres allerbedste for at forstå og forklare de vilde ting, der foregår - og sørger for den gode stemning imens.
+Værter: Mads Læbel og Jens Malthe Næsby.</description>
+            <pubDate>Tue, 01 Dec 2026 16:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="168481551" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6adb428f72191fe5361a366e/11a101825e1552857fcacbc69e4b8454d65a2cd2ad531599956b8908dd1ffd47"/>
+        </item>
         <item>
             <guid isPermalink="false">13332626491</guid>
             <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/hvilken-farve-har-regeringen-lige-nu-13332626491</link>
@@ -1341,20 +1354,6 @@ Værter: Mathilde Muus og Jens Malthe Næsby.</description>
             <itunes:duration>01:57:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="168481557" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:695fa4549b5f95353489ca4f/8e1a4863583528c8d3ef47810abfed1ea06298739f99569206e1f7fd1590a7da"/>
-        </item>
-        <item>
-            <guid isPermalink="false">13332626231</guid>
-            <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/dsb-har-hacket-systemet-13332626231</link>
-            <title>DSB har hacket systemet</title>
-            <description>Der er en masse bøvl med DSB og deres tider. De sidste 13 måneder har det kun været i én af de 13 måneder, hvor 75% af alle rejsende har været fremme til tiden. Og nu har de opfundet en løsning: Kør langsommere og kør færre ture. Simpelthen!
-Det skal også handle om at kigge på fugle i storbyen. Nej, det er ikke på den der Djames Braun-måde, men ægte at kigge på fugle i naturen. For Mathilde så et smart par kigge efter fugle i Valbyparken. "Kan man være ornitolog i København?", tænkte Mathilde, så vi ringer til Jørn Dyhrberg Larsen, naturvejleder ved Fugleværnsfonden. Og så har Jens Malthe fundet på et helt nyt og måske lidt spicy navn til UV-indekset.
-Værter: Mathilde Muus og Jens Malthe Næsby.</description>
-            <pubDate>Mon, 01 Jun 2026 16:03:00 +0200</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="168481557" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:695fa4549b5f95353489ca48/f49492c9ba02a0ee8038ce8bd68ea6d2e1491a3ba066216b2fe11cb144d7a7e1"/>
         </item>
     </channel>
 </rss>
