@@ -9,7 +9,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Tue, 01 Dec 2026 18:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 18:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -24,6 +24,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">13332621493</guid>
+            <link>https://www.dr.dk/lyd/p3/nynne-fm/nynne-fm/musikalsk-aarsopgoerelse-13332621493</link>
+            <title>Musikalsk årsopgørelse</title>
+            <description>På Nynne FM får musikken sin fulde båndbredde. Vær med, når Nynne Givskov inviterer dig tættere på de sange, vi elsker, dem vi ikke kan slippe, og dem vi ikke helt forstår endnu. Programmet er hjemstedet for Danmarks Sejeste Playliste - og hver uge kan du være med til at bestemme, hvordan den lyder!
+Nynne FM - én frekvens, den vigtigste musik!</description>
+            <pubDate>Wed, 02 Dec 2026 18:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="168482189" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c299b7b148e5451e2a732/7d461ac28e0765cf7b0dd9151b20af458cf5728c24968048e4f4fc6a7971bf55"/>
+        </item>
         <item>
             <guid isPermalink="false">13332621492</guid>
             <link>https://www.dr.dk/lyd/p3/nynne-fm/nynne-fm/club-cuffing-season-13332621492</link>
@@ -205,19 +218,6 @@ Nynne FM - én frekvens, den vigtigste musik!</description>
             <itunes:duration>01:57:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="168481612" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c29dc3c744b7aa3d428d4/2f1abb6e8cf387fc71c7d74d28d6082d81084be376b4ecc934166b13fe31a5c3"/>
-        </item>
-        <item>
-            <guid isPermalink="false">13332621452</guid>
-            <link>https://www.dr.dk/lyd/p3/nynne-fm/nynne-fm/dax-wax-og-miss-sixty-13332621452</link>
-            <title>Dax wax og Miss Sixty</title>
-            <description>På Nynne FM får musikken sin fulde båndbredde. Vær med, når Nynne Givskov inviterer dig tættere på de sange, vi elsker, dem vi ikke kan slippe, og dem vi ikke helt forstår endnu. Programmet er hjemstedet for Danmarks Sejeste Playliste - og hver uge kan du være med til at bestemme, hvordan den lyder!
-Nynne FM - én frekvens, den vigtigste musik!</description>
-            <pubDate>Tue, 03 Nov 2026 18:03:00 +0100</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="168482187" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c29927b148e5451e2a64e/8959015ffc1549cebcce43bdbf37071161959a03de34f66bb19a9f3d8a63d4ca"/>
         </item>
     </channel>
 </rss>
