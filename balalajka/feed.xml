@@ -9,7 +9,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Wed, 02 Dec 2026 16:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 16:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -24,6 +24,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">13332626494</guid>
+            <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/torsdag-3-december-2026-13332626494</link>
+            <title>Torsdag 3. december 2026</title>
+            <description>Verden er gået Balalajka! Lyt med, når Mads og Jens Malthe gør deres allerbedste for at forstå og forklare de vilde ting, der foregår - og sørger for den gode stemning imens.
+Værter: Mads Læbel og Jens Malthe Næsby.</description>
+            <pubDate>Thu, 03 Dec 2026 16:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="168481551" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6adb4253d1248e6778452775/b6f01ec0b2ce267e445babc7e64f83ee29208e086d7ef0effd372b07f33c4a11"/>
+        </item>
         <item>
             <guid isPermalink="false">13332626493</guid>
             <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/nordic-space-force-skal-vi-ogsaa-foere-krig-i-rummet-13332626493</link>
@@ -1346,20 +1359,6 @@ Værter: Mathilde Muus og Jens Malthe Næsby.</description>
             <itunes:duration>01:57:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="168482133" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:695fa455f646bd987be0a201/8cb0f96e7c9a9dad79c0402689676ddf252a49937fefcb8f793850f4896da7ff"/>
-        </item>
-        <item>
-            <guid isPermalink="false">13332626233</guid>
-            <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/store-ministerdag-13332626233</link>
-            <title>Store ministerdag!</title>
-            <description>I dag er de 21 ministre blevet præsenteret, og hu-hej der er mange, man lige skal holde styr på. "Men hvem er egentlig den specifikke minister for MIG?!", tænker du med statsgaranti. Og ved du hvad? Jeg har det perfekte radioindslag til dig! Og apropos de nye ministre, så skal vi også lige tale om de gaver, som de nye og gamle ministre giver til hinanden.
-Det skal også handle om en meningsmåling, som DR står bag. For de har lavet en meningsmåling, der handler om, hvem der egentlig bærer hovedansvaret for, hvorfor Danmark ikke kvalificerede sig til VM. Og der vil Jens Malthe gerne tage den skridtet videre, for HVIS Danmark taber til Congo i aften, hvem bærer så hovedansvaret for det?
-Værter: Mathilde Muus og Jens Malthe Næsby.</description>
-            <pubDate>Wed, 03 Jun 2026 16:03:00 +0200</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="168482133" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:695fa454f646bd987be0a1f6/8da93db4af49856dbd9c6a929828329734dbdf92ec910688357374fe1931504d"/>
         </item>
     </channel>
 </rss>
