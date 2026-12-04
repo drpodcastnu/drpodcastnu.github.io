@@ -10,7 +10,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Thu, 03 Dec 2026 18:05:00 +0100</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 18:05:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -25,6 +25,20 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">15452623495</guid>
+            <link>https://www.dr.dk/lyd/p5/hithouse/hithouse-2026/fredag-4-december-2026-15452623495</link>
+            <title>Fredag 4. december 2026</title>
+            <description>Musik og historier fra 
+pigtrådsæraen.
+Vært: Jørgen de Mylius.</description>
+            <pubDate>Fri, 04 Dec 2026 18:05:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>00:55:04</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="79313146" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c3d0e7b148e5451e37710/06d908f953b390d00bdb0fbb6e343438d0bb67924ccf5e1ebd4c37391a8c206e"/>
+        </item>
         <item>
             <guid isPermalink="false">15452623494</guid>
             <link>https://www.dr.dk/lyd/p5/hithouse/hithouse-2026/torsdag-3-december-2026-15452623494</link>
@@ -66,20 +80,6 @@ Vært: Jørgen de Mylius.</description>
             <itunes:duration>00:55:04</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="79313146" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c3d0d7b148e5451e376fb/9ce44117237d7eb6d2380d2ceb65442462e9f2275902a72711dcfd9bd4b40ce0"/>
-        </item>
-        <item>
-            <guid isPermalink="false">15452623491</guid>
-            <link>https://www.dr.dk/lyd/p5/hithouse/hithouse-2026/mandag-30-november-2026-15452623491</link>
-            <title>Mandag 30. november 2026</title>
-            <description>Musik og historier fra 
-pigtrådsæraen.
-Vært: Jørgen de Mylius.</description>
-            <pubDate>Mon, 30 Nov 2026 18:05:00 +0100</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>00:55:04</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="79313146" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c3d0d7b148e5451e376e3/08702f1d15e4b484c531286250f5d58c4d4a54d4ab65c6a022f8897151ac6fdf"/>
         </item>
     </channel>
 </rss>
