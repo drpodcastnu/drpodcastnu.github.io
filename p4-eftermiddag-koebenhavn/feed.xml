@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Fri, 04 Dec 2026 16:05:00 +0100</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 15:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -24,6 +24,18 @@ Genudgivet RSS-feed.</description>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
         <item>
+            <guid isPermalink="false">14802630501</guid>
+            <link>https://www.dr.dk/lyd/p4kbh/p4-eftermiddag-koebenhavn/p4-eftermiddag-koebenhavn-2026/mandag-7-december-2026-14802630501</link>
+            <title>Mandag 7. december 2026</title>
+            <description>P4 Eftermiddag København er dit soundtrack til en god tur hjem. Vi er både din vejviser i trafikken og i den dag, der er ved at være gået.</description>
+            <pubDate>Mon, 07 Dec 2026 15:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>02:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="254882055" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a27ea1c5b74798dfa6fb598/089c0cd4f1d226452d3d9535f08e76bb0eddfe24fdccb2a41e21f1ce185ebde2"/>
+        </item>
+        <item>
             <guid isPermalink="false">14802630495</guid>
             <link>https://www.dr.dk/lyd/p4kbh/p4-eftermiddag-koebenhavn/p4-eftermiddag-koebenhavn-2026/fredag-4-december-2026-14802630495</link>
             <title>Fredag 4. december 2026</title>
@@ -34,18 +46,6 @@ Genudgivet RSS-feed.</description>
             <itunes:duration>01:55:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="165601479" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a27ea1b1866a1f52aab5667/938f87f2fa36d22dde2cb124615d8b7d9ff9e7c8f0a66b29194e0fe76e5133cd"/>
-        </item>
-        <item>
-            <guid isPermalink="false">14802630494</guid>
-            <link>https://www.dr.dk/lyd/p4kbh/p4-eftermiddag-koebenhavn/p4-eftermiddag-koebenhavn-2026/torsdag-3-december-2026-14802630494</link>
-            <title>Torsdag 3. december 2026</title>
-            <description>P4 Eftermiddag København er dit soundtrack til en god tur hjem. Vi er både din vejviser i trafikken og i den dag, der er ved at være gået.</description>
-            <pubDate>Thu, 03 Dec 2026 15:03:00 +0100</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>02:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="254881479" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a27ea1be13834bf134516d2/e300f124712e7096d1f830976385aa3617ecd3d5e493a3e3b90adc1994e7f739"/>
         </item>
     </channel>
 </rss>

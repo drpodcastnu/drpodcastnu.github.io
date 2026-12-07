@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Fri, 04 Dec 2026 16:05:00 +0100</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 15:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -24,6 +24,18 @@ Genudgivet RSS-feed.</description>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
         <item>
+            <guid isPermalink="false">14602630501</guid>
+            <link>https://www.dr.dk/lyd/p4fyn/p4-eftermiddag-fyn/p4-eftermiddag-fyn-2026/mandag-7-december-2026-14602630501</link>
+            <title>Mandag 7. december 2026</title>
+            <description>P4 Eftermiddag Fyn er dit soundtrack til en god tur hjem. Vi er både din vejviser i trafikken og i den dag, der er ved at være gået.</description>
+            <pubDate>Mon, 07 Dec 2026 15:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>02:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="254881472" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c432a3c744b7aa3d53b43/01b647ab7c3e06a0e6d57aad574f0772646808ee975bcd382afbac07c861ee9e"/>
+        </item>
+        <item>
             <guid isPermalink="false">14602630495</guid>
             <link>https://www.dr.dk/lyd/p4fyn/p4-eftermiddag-fyn/p4-eftermiddag-fyn-2026/fredag-4-december-2026-14602630495</link>
             <title>Fredag 4. december 2026</title>
@@ -34,18 +46,6 @@ Genudgivet RSS-feed.</description>
             <itunes:duration>01:55:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="165602048" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c432a7b148e5451e3c3fb/7e4757e54e86736e1a63933cd79cc225bc455afe4c7b4cd258930027eeeff8b6"/>
-        </item>
-        <item>
-            <guid isPermalink="false">14602630494</guid>
-            <link>https://www.dr.dk/lyd/p4fyn/p4-eftermiddag-fyn/p4-eftermiddag-fyn-2026/torsdag-3-december-2026-14602630494</link>
-            <title>Torsdag 3. december 2026</title>
-            <description>P4 Eftermiddag Fyn er dit soundtrack til en god tur hjem. Vi er både din vejviser i trafikken og i den dag, der er ved at være gået.</description>
-            <pubDate>Thu, 03 Dec 2026 15:03:00 +0100</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>02:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="254882048" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c432a3c744b7aa3d53b3c/65413fb5123f9f3e5d0038fd43bb0c1886604605238ceb017046ea125ffb3916"/>
         </item>
     </channel>
 </rss>
