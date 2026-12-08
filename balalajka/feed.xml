@@ -9,7 +9,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Thu, 03 Dec 2026 16:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 16:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -24,6 +24,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">13332626502</guid>
+            <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/tirsdag-8-december-2026-13332626502</link>
+            <title>Tirsdag 8. december 2026</title>
+            <description>Verden er gået Balalajka! Lyt med, når Mads og Jens Malthe gør deres allerbedste for at forstå og forklare de vilde ting, der foregår - og sørger for den gode stemning imens.
+Værter: Mads Læbel og Jens Malthe Næsby.</description>
+            <pubDate>Tue, 08 Dec 2026 16:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="168481551" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6adb425bd1248e67784527d4/65e757e4f5b2837803476c77a2739d5c69c540b8628f614c1be2464c50cf7645"/>
+        </item>
         <item>
             <guid isPermalink="false">13332626494</guid>
             <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/scaglione-fanklubben-er-tilbage-13332626494</link>
@@ -1334,19 +1347,6 @@ Værter: Mathilde Muus og Jens Malthe Næsby.</description>
             <itunes:duration>01:57:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="168482191" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:695fa455f646bd987be0a216/766dbffa4ba9532771b62f68911bc24b02a08cc1804e24454134053c61e3d8de"/>
-        </item>
-        <item>
-            <guid isPermalink="false">13332626241</guid>
-            <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/mandag-8-juni-2026-13332626241</link>
-            <title>Mandag 8. juni 2026</title>
-            <description>Verden er gået Balalajka! Lyt med, når Jens Malthe og Mathilde gør deres allerbedste for at forstå og forklare de vilde ting, der foregår - og sørger for den gode stemning imens.
-Værter: Mathilde Muus og Jens Malthe Næsby.</description>
-            <pubDate>Mon, 08 Jun 2026 16:03:00 +0200</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="168482133" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:695fa4559b5f95353489ca55/c920fc5108e5c265b8202dab036153dc4894498658cc8049b4427eeef3bbe179"/>
         </item>
     </channel>
 </rss>

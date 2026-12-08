@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Mon, 07 Dec 2026 16:05:00 +0100</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 16:05:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -23,6 +23,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">11802610502</guid>
+            <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/tirsdag-8-december-2026-11802610502</link>
+            <title>Tirsdag 8. december 2026</title>
+            <description>Er Ocasio-Cortez en reel udfordrer til Chuck Schumer i Senatet? Er sædbankerne klar til et forbud mod anonym sæddonation? Hvad er Danmarks rolle i nyt europæisk missilforsvar?  
+Dagens værter: Anne Kirstine Hermann og Pernille Rudbæk.</description>
+            <pubDate>Tue, 08 Dec 2026 16:05:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:50:04</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="158498339" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a7f01262e60e1edf82e72db/388d7287372ef8cea5c79c4ce148268055d9a1e82ee654d4a1d45735dfd87d03"/>
+        </item>
         <item>
             <guid isPermalink="false">11802610501</guid>
             <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/mandag-7-december-2026-11802610501</link>
@@ -1662,19 +1675,6 @@ Dagens værter: Søren Carlsen og Anne Kirstine Hermann.</description>
             <itunes:duration>01:50:01</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="158449407" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69d3cd35557f5615c5be5c28/a024203ef9475dfbcd1347de88bfa1a1cc0a4840e9203cf25af02bbce4a3f2c3"/>
-        </item>
-        <item>
-            <guid isPermalink="false">11802610245</guid>
-            <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/fredag-12-juni-2026-11802610245</link>
-            <title>Fredag 12. juni 2026</title>
-            <description>Hvad betyder Kofoedsagen kommunikationsmæssigt for SF? Hvad betyder det for Trump, at USA spiller deres første kamp på hjemmebane til VM i aften? Skal taxachauffører sidestilles med fængselsbetjente, når det kommer til sex på arbejde?
-Dagens vært: Ole Brink.</description>
-            <pubDate>Fri, 12 Jun 2026 16:05:00 +0200</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:49:58</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="158364731" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69d3cd72557f5615c5be5e7a/bb467cc42a9d6dafdefa203a3d66496eb8998d112ef0a0e8933f9f22270a58e7"/>
         </item>
     </channel>
 </rss>
