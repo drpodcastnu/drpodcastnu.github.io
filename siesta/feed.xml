@@ -9,7 +9,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Thu, 03 Dec 2026 12:15:00 +0100</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 12:15:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -24,6 +24,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">12422633502</guid>
+            <link>https://www.dr.dk/lyd/p2/siesta/siesta/leg-12422633502</link>
+            <title>Leg</title>
+            <description>I dag er Siesta i det legende hjørne. Til dig der er med på legen, og er nysgerrig på musik der overrasker. Nyd kreative komponisters opfindsomme idéer. 
+Vært: Carsten Wolf Andersen.</description>
+            <pubDate>Tue, 08 Dec 2026 12:15:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>00:45:04</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="64906349" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0d802b3c744b7aa3e098fd/ae2d064ce3f6c42e9e5574669ca541d7c07f9b20ad4e6d313579cae02cf6f8db"/>
+        </item>
         <item>
             <guid isPermalink="false">12422633494</guid>
             <link>https://www.dr.dk/lyd/p2/siesta/siesta/melankoli-12422633494</link>
