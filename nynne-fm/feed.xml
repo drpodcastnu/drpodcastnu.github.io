@@ -9,7 +9,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Tue, 08 Dec 2026 18:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 18:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -24,6 +24,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">13332621503</guid>
+            <link>https://www.dr.dk/lyd/p3/nynne-fm/nynne-fm/onsdag-9-december-2026-13332621503</link>
+            <title>Onsdag 9. december 2026</title>
+            <description>På Nynne FM får musikken sin fulde båndbredde. Vær med, når Nynne Givskov inviterer dig tættere på de sange, vi elsker, dem vi ikke kan slippe, og dem vi ikke helt forstår endnu. Programmet er hjemstedet for Danmarks Sejeste Playliste - og hver uge kan du være med til at bestemme, hvordan den lyder!
+Nynne FM - én frekvens, den vigtigste musik!</description>
+            <pubDate>Wed, 09 Dec 2026 18:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="168482165" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c299c7b148e5451e2a748/faf1fb00f013a5c210a824f623b07f32e0c67374bc38ba2d9c742c22a077013b"/>
+        </item>
         <item>
             <guid isPermalink="false">13332621502</guid>
             <link>https://www.dr.dk/lyd/p3/nynne-fm/nynne-fm/vil-ikke-vide-mere-13332621502</link>
@@ -205,19 +218,6 @@ Nynne FM - én frekvens, den vigtigste musik!</description>
             <itunes:duration>01:57:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="168482185" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c29997b148e5451e2a6e8/f5c3fa70c3f97aecaf1dfa6622bca32712993671c68d4b08bb7639ce0687e377"/>
-        </item>
-        <item>
-            <guid isPermalink="false">13332621462</guid>
-            <link>https://www.dr.dk/lyd/p3/nynne-fm/nynne-fm/er-labrinth-gal-eller-genial-13332621462</link>
-            <title>Er Labrinth gal eller genial?</title>
-            <description>På Nynne FM får musikken sin fulde båndbredde. Vær med, når Nynne Givskov inviterer dig tættere på de sange, vi elsker, dem vi ikke kan slippe, og dem vi ikke helt forstår endnu. Programmet er hjemstedet for Danmarks Sejeste Playliste - og hver uge kan du være med til at bestemme, hvordan den lyder!
-Nynne FM - én frekvens, den vigtigste musik!</description>
-            <pubDate>Tue, 10 Nov 2026 18:03:00 +0100</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="168482165" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c29957b148e5451e2a698/00ee0aa09a567df6ef77e70781264aa328c702a70edab616c9028d714ecc3970"/>
         </item>
     </channel>
 </rss>

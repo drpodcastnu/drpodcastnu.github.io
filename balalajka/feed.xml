@@ -9,7 +9,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Tue, 08 Dec 2026 16:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 16:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -24,6 +24,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">13332626503</guid>
+            <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/onsdag-9-december-2026-13332626503</link>
+            <title>Onsdag 9. december 2026</title>
+            <description>Verden er gået Balalajka! Lyt med, når Mads og Jens Malthe gør deres allerbedste for at forstå og forklare de vilde ting, der foregår - og sørger for den gode stemning imens.
+Værter: Mads Læbel og Jens Malthe Næsby.</description>
+            <pubDate>Wed, 09 Dec 2026 16:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="168481551" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6adb425bd1248e67784527db/f151487cd1276d3bbee243f801ff12fe388dbe66d2ebfc08a855462c68e4b942"/>
+        </item>
         <item>
             <guid isPermalink="false">13332626502</guid>
             <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/freyja-en-krigsfilm-af-mads-korsager-13332626502</link>
@@ -1336,20 +1349,6 @@ Værter: Mathilde Muus og Jens Malthe Næsby.</description>
             <itunes:duration>01:57:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="168481543" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:695fa4569b5f95353489ca75/d2724bcff6f9d59e2d7414010e0196ff4fc2462c7afdfd21be7dd56b1f0b2c4d"/>
-        </item>
-        <item>
-            <guid isPermalink="false">13332626242</guid>
-            <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/hvad-kan-erstatte-et-jordbaer-13332626242</link>
-            <title>Hvad kan erstatte et jordbær?</title>
-            <description>I Norge sker der noget ret sindssygt. For en svampesygdom er ved at slå de norske jordbær ihjel. Spørgsmålet er så: Hvad i alverden skal der ske, hvis den sygdom kom til Danmark? Det ville jo i så fald betyde, at vi skal finde et vikarbær for jordbærret, HVIS det forsvinder fra Danmark? For hvad skal man så putte på en jordbærtærte? Vi ringer til en vores helt eksBÆRt, nemlig Rosa fra Bagedysten!
-Det skal også handle om offentlig transport, når man bor ude på landet. For Regeringen har foreslået gratis offentlig transport til alle unge under 22. Og det er jo rigtig fint, hvis der rent faktisk går bus, tog og metro. Men hvad med ude på landet? For der går nærmest ingen busser! Vi hører fra jer unge, der bor derude hvor kraverne vender, og hvordan det står til med den offentlige transport.
-Værter: Mathilde Muus og Jens Malthe Næsby.</description>
-            <pubDate>Tue, 09 Jun 2026 16:03:00 +0200</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="168482191" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:695fa455f646bd987be0a216/766dbffa4ba9532771b62f68911bc24b02a08cc1804e24454134053c61e3d8de"/>
         </item>
     </channel>
 </rss>
