@@ -9,7 +9,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Wed, 09 Dec 2026 18:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 18:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -24,6 +24,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">13332621504</guid>
+            <link>https://www.dr.dk/lyd/p3/nynne-fm/nynne-fm/nynne-fm-med-fri-a-saiya-13332621504</link>
+            <title>Nynne FM med Friða Saiya</title>
+            <description>På Nynne FM får musikken sin fulde båndbredde. Vær med, når Nynne Givskov inviterer dig tættere på de sange, vi elsker, dem vi ikke kan slippe, og dem vi ikke helt forstår endnu. Programmet er hjemstedet for Danmarks Sejeste Playliste - og hver uge kan du være med til at bestemme, hvordan den lyder!
+Nynne FM - én frekvens, den vigtigste musik!</description>
+            <pubDate>Thu, 10 Dec 2026 18:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="168482180" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c299c7b148e5451e2a74f/1ac47fd006de47814762520150431ba939389dba2b6a7b8a44ba5abece5e716a"/>
+        </item>
         <item>
             <guid isPermalink="false">13332621503</guid>
             <link>https://www.dr.dk/lyd/p3/nynne-fm/nynne-fm/anthem-til-din-heksecirkel-13332621503</link>
@@ -205,19 +218,6 @@ Nynne FM - én frekvens, den vigtigste musik!</description>
             <itunes:duration>01:57:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="168482182" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c29993c744b7aa3d42592/e59f6ba9240af43c9784af6832656b7705480291968b1196ed4c52c809a8e1b6"/>
-        </item>
-        <item>
-            <guid isPermalink="false">13332621463</guid>
-            <link>https://www.dr.dk/lyd/p3/nynne-fm/nynne-fm/rosalias-1000-sangs-playliste-13332621463</link>
-            <title>Rosalias 1000-sangs-playliste</title>
-            <description>På Nynne FM får musikken sin fulde båndbredde. Vær med, når Nynne Givskov inviterer dig tættere på de sange, vi elsker, dem vi ikke kan slippe, og dem vi ikke helt forstår endnu. Programmet er hjemstedet for Danmarks Sejeste Playliste - og hver uge kan du være med til at bestemme, hvordan den lyder!
-Nynne FM - én frekvens, den vigtigste musik!</description>
-            <pubDate>Wed, 11 Nov 2026 18:03:00 +0100</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="168482185" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c29997b148e5451e2a6e8/f5c3fa70c3f97aecaf1dfa6622bca32712993671c68d4b08bb7639ce0687e377"/>
         </item>
     </channel>
 </rss>

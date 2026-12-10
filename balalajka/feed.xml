@@ -9,7 +9,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Wed, 09 Dec 2026 16:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 16:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -24,6 +24,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">13332626504</guid>
+            <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/torsdag-10-december-2026-13332626504</link>
+            <title>Torsdag 10. december 2026</title>
+            <description>Verden er gået Balalajka! Lyt med, når Mads og Jens Malthe gør deres allerbedste for at forstå og forklare de vilde ting, der foregår - og sørger for den gode stemning imens.
+Værter: Mads Læbel og Jens Malthe Næsby.</description>
+            <pubDate>Thu, 10 Dec 2026 16:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="168482127" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6adb425c72191fe5361a3435/4d2aaf2333d539bad108bec676934ff54301f53649b93c25b7e46b36761e5d3f"/>
+        </item>
         <item>
             <guid isPermalink="false">13332626503</guid>
             <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/hvad-er-en-9-8-krise-13332626503</link>
@@ -1338,20 +1351,6 @@ Værter: Mathilde Muus og Jens Malthe Næsby.</description>
             <itunes:duration>01:57:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="168482133" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:695fa4569b5f95353489ca90/08f10e6beca918421fd32f3d00e9841ee366e126447d8c610cc69bbc3e40764d"/>
-        </item>
-        <item>
-            <guid isPermalink="false">13332626243</guid>
-            <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/anonyme-kilder-afsloerer-mathilde-prutter-for-meget-13332626243</link>
-            <title>Anonyme kilder afslører: Mathilde prutter for meget</title>
-            <description>Socialdemokratiet er blevet sure efter anonyme socialdemokrater har kritiseret Mette Frederiksen overfor DR. Det er særligt brugen af anonyme kilder, som de er jævnt trætte af. Men hvor træls er det egentlig? Mads Læbel, der er erstatning for Jens Malthe i dag, har talt med fire anonyme kilder om Mathilde og hendes arbejdsgang.
-Så tager vi også endnu en runde med vores jordbær-eventyr. For vi skal have testet nogle forskellige tærter uden jordbær. Men vi vil også gerne have en ekstra stemme med, der kan være med til at vurdere om vi kan finde det rigtige vikar-bær for jordbærret. Så skal det også handle om katte og om entusiasmen over det kommende VM. 
-Værter: Mathilde Muus og Jens Malthe Næsby.</description>
-            <pubDate>Wed, 10 Jun 2026 16:03:00 +0200</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="168481543" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:695fa4569b5f95353489ca75/d2724bcff6f9d59e2d7414010e0196ff4fc2462c7afdfd21be7dd56b1f0b2c4d"/>
         </item>
     </channel>
 </rss>
