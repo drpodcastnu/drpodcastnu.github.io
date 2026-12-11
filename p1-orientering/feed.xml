@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Thu, 10 Dec 2026 16:05:00 +0100</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 16:05:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -23,6 +23,20 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">11802610505</guid>
+            <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/fredag-11-december-2026-11802610505</link>
+            <title>Fredag 11. december 2026</title>
+            <description>Hvorfor er American Pie sådan en god sang? Hvad sker der i Novo-toppen?
+Hvorfor hænger der nisser og boller på Claus Tranbergs husfacade i Klemensker?
+Dagens værter: Julie Toft og Ole Brink.</description>
+            <pubDate>Fri, 11 Dec 2026 16:05:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:50:06</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="158554683" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a7f01270c48a499331eb366/8c89c1463bd94535ca17e0f93f8c70bd8707c4e08339a5764c308983b5087034"/>
+        </item>
         <item>
             <guid isPermalink="false">11802610504</guid>
             <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/torsdag-10-december-2026-11802610504</link>
@@ -1690,19 +1704,6 @@ Dagens værter: Søren Carlsen og Julie Hornbek Toft.</description>
             <itunes:duration>01:50:03</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="158476923" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69d3cd36557f5615c5be5c31/acca6f2fd1c401262b7fdfa5b316ec02c17c06e8f8b5dfd673b7c5512fa2c284"/>
-        </item>
-        <item>
-            <guid isPermalink="false">11802610251</guid>
-            <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/mandag-15-juni-2026-11802610251</link>
-            <title>Mandag 15. juni 2026</title>
-            <description>Hvad betyder dette VM for iranerne og hvor tæt er landsholdet knyttet til præstestyret? Hvad er udfaldet af retssagen mod Marius Høiby og hvordan har modtagelsen af hans dom været i Norge? Hvorfor føler nogle grønlændere sig nødsaget til at undertrykke sin grønlandske oprindelse?
-Dagens værter: Søren Carlsen og Anne Kirstine Hermann.</description>
-            <pubDate>Mon, 15 Jun 2026 16:05:00 +0200</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:50:01</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="158449407" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69d3cd35557f5615c5be5c28/a024203ef9475dfbcd1347de88bfa1a1cc0a4840e9203cf25af02bbce4a3f2c3"/>
         </item>
     </channel>
 </rss>

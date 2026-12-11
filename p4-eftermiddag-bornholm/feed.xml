@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Thu, 10 Dec 2026 15:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 16:05:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -23,6 +23,18 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">14902630505</guid>
+            <link>https://www.dr.dk/lyd/p4bornholm/p4-eftermiddag-bornholm/p4-eftermiddag-bornholm/fredag-11-december-2026-14902630505</link>
+            <title>Fredag 11. december 2026</title>
+            <description>P4 Eftermiddag Bornholm er dit soundtrack til en god tur hjem. Vi er både din vejviser i trafikken og i den dag, der er ved at være gået.</description>
+            <pubDate>Fri, 11 Dec 2026 16:05:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:55:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="165601477" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69fc512d90091f11f7c34b2b/47ef71bd42cc2c7abe523b985cdc56260aedf4a4cdde8fe01efc38c662dd430f"/>
+        </item>
         <item>
             <guid isPermalink="false">14902630504</guid>
             <link>https://www.dr.dk/lyd/p4bornholm/p4-eftermiddag-bornholm/p4-eftermiddag-bornholm/torsdag-10-december-2026-14902630504</link>
@@ -58,18 +70,6 @@ Genudgivet RSS-feed.</description>
             <itunes:duration>02:57:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="254881477" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69fc512d90091f11f7c34b1d/13c935fef5967664d906238a5185380f53320268218dbd46cfe46ccf4be3f31a"/>
-        </item>
-        <item>
-            <guid isPermalink="false">14902630501</guid>
-            <link>https://www.dr.dk/lyd/p4bornholm/p4-eftermiddag-bornholm/p4-eftermiddag-bornholm/mandag-7-december-2026-14902630501</link>
-            <title>Mandag 7. december 2026</title>
-            <description>P4 Eftermiddag Bornholm er dit soundtrack til en god tur hjem. Vi er både din vejviser i trafikken og i den dag, der er ved at være gået.</description>
-            <pubDate>Mon, 07 Dec 2026 15:03:00 +0100</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>02:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="254881477" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69fc512d2b1870316de299e8/f5029927c05fe22fa47875e7ec5bd2594e49a24e595215ab58668d27b644beeb"/>
         </item>
     </channel>
 </rss>
