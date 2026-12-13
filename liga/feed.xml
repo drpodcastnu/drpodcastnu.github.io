@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Sat, 12 Dec 2026 18:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 15:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -23,6 +23,18 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">13652602507</guid>
+            <link>https://www.dr.dk/lyd/p4/liga/liga-2026/soendag-13-december-2026-13652602507</link>
+            <title>Søndag 13. december 2026</title>
+            <description>Sportsunderholdning, hvor lytterne får alt at vide om de største og mest spektakulære begivenheder fra sportens verden. Her er gæster, live reportager, god stemning og masser af kærlighed for sporten.</description>
+            <pubDate>Sun, 13 Dec 2026 15:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>04:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="427681530" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6b1173d47e1d467dfcd11042/fbce5ad16e17241b4dfe5447b09def27caecd190c176cf8d5acce6d81ca27369"/>
+        </item>
         <item>
             <guid isPermalink="false">13652602506</guid>
             <link>https://www.dr.dk/lyd/p4/liga/liga-2026/loerdag-12-december-2026-13652602506</link>
@@ -226,18 +238,6 @@ Genudgivet RSS-feed.</description>
             <itunes:duration>04:55:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="424802106" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6aba65aa13232de0850c9733/245aa1d4332d62fe447edbe2005b9fd336b1480d001d97d1a2dc676db111934d"/>
-        </item>
-        <item>
-            <guid isPermalink="false">13652602466</guid>
-            <link>https://www.dr.dk/lyd/p4/liga/liga-2026/loerdag-14-november-2026-13652602466</link>
-            <title>Lørdag 14. november 2026</title>
-            <description>Sportsunderholdning, hvor lytterne får alt at vide om de største og mest spektakulære begivenheder fra sportens verden. Her er gæster, live reportager, god stemning og masser af kærlighed for sporten.</description>
-            <pubDate>Sat, 14 Nov 2026 18:03:00 +0100</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>04:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="427681530" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6aba648113232de0850c8888/aeb97afd734a10eff18d3aeac523825accc7c983de92b85a9d506c1fc34e76d7"/>
         </item>
     </channel>
 </rss>
