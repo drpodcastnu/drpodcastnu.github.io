@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Fri, 11 Dec 2026 08:30:00 +0100</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 08:30:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -23,6 +23,20 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">12422630511</guid>
+            <link>https://www.dr.dk/lyd/p2/hej-p2/hej-p2-2026/lysestager-12422630511</link>
+            <title>Lysestager</title>
+            <description>Fortæl om lysestage, du har et særligt forhold til! 
+Vi giver dit input radiovinger, hvis du skriver til hejp2@dr.dk - eller skriver til os i app'en DR Lyd!  
+Vært: Jakob Wivel.</description>
+            <pubDate>Mon, 14 Dec 2026 08:30:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>02:22:06</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="204636455" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c0f0b7b148e5451e162d7/6e2e27e415485dd28e5d5746cdfe05431346c8e2bd87b7a08ad7eb6852fa5dae"/>
+        </item>
         <item>
             <guid isPermalink="false">12422630505</guid>
             <link>https://www.dr.dk/lyd/p2/hej-p2/hej-p2-2026/det-ultimative-juleinstrument-12422630505</link>
