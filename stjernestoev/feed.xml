@@ -10,7 +10,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Mon, 14 Dec 2026 16:05:00 +0100</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 16:05:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -26,6 +26,20 @@ Genudgivet RSS-feed.</description>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
         <item>
+            <guid isPermalink="false">15452636512</guid>
+            <link>https://www.dr.dk/lyd/p5/stjernestoev/stjernestoev/tirsdag-15-december-2026-15452636512</link>
+            <title>Tirsdag 15. december 2026</title>
+            <description>Når decembermørket sænker sig, tænder Stjernestøv for julemusikken - og for historierne bag. 
+Vi følger ikke bare én stjerne, men lader os føre fra julehit til julehit, fra store stemmer til oversete perler og fra dengang til nu. 
+Med gløgg i koppen, stjernekasterkrudt i luften og værten som musikalsk juleguide finder vi sangene, minderne og de små historier, der får julen til at lyde helt særlig.</description>
+            <pubDate>Tue, 15 Dec 2026 16:05:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:43:08</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="148530678" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6b001691bc79ec513f3b3e00/5744355a375e11d2c9d9ec3a76896316f9f48bd17c3fa3d3e7d1296cee6d7554"/>
+        </item>
+        <item>
             <guid isPermalink="false">15452636511</guid>
             <link>https://www.dr.dk/lyd/p5/stjernestoev/stjernestoev/mandag-14-december-2026-15452636511</link>
             <title>Mandag 14. december 2026</title>
@@ -38,20 +52,6 @@ Med gløgg i koppen, stjernekasterkrudt i luften og værten som musikalsk julegu
             <itunes:duration>01:44:01</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="149785720" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6b001691a07f3d45f4dc3e97/d38bbcfc50f01150d99c0bccc2124cae223b5e2c2347c709c70db88afc78318b"/>
-        </item>
-        <item>
-            <guid isPermalink="false">15452636505</guid>
-            <link>https://www.dr.dk/lyd/p5/stjernestoev/stjernestoev/fredag-11-december-2026-15452636505</link>
-            <title>Fredag 11. december 2026</title>
-            <description>Når decembermørket sænker sig, tænder Stjernestøv for julemusikken - og for historierne bag. 
-Vi følger ikke bare én stjerne, men lader os føre fra julehit til julehit, fra store stemmer til oversete perler og fra dengang til nu. 
-Med gløgg i koppen, stjernekasterkrudt i luften og værten som musikalsk juleguide finder vi sangene, minderne og de små historier, der får julen til at lyde helt særlig.</description>
-            <pubDate>Fri, 11 Dec 2026 16:05:00 +0100</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:44:01</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="149791480" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6b001690bc79ec513f3b3dec/a4257ed8e70a1f186ee6c0b1e352110e79dec6a0d076887d8cd669e5ab7088b3"/>
         </item>
     </channel>
 </rss>

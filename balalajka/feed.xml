@@ -9,7 +9,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Mon, 14 Dec 2026 16:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 16:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -24,6 +24,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">13332626512</guid>
+            <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/tirsdag-15-december-2026-13332626512</link>
+            <title>Tirsdag 15. december 2026</title>
+            <description>Verden er gået Balalajka! Lyt med, når Mads og Jens Malthe gør deres allerbedste for at forstå og forklare de vilde ting, der foregår - og sørger for den gode stemning imens.
+Vært: Mads Læbel.</description>
+            <pubDate>Tue, 15 Dec 2026 16:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="168481527" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6adb425bd1248e67784527e2/043583d96c5d16d93454b84c421f0233153d734bd40bf16f4a1b22bccb25601d"/>
+        </item>
         <item>
             <guid isPermalink="false">13332626511</guid>
             <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/har-du-nogensinde-tjent-lidt-penge-paa-dine-venner-13332626511</link>
@@ -1341,20 +1354,6 @@ Værter: Mads Læbel og Jens Malthe Næsby.</description>
             <itunes:duration>01:57:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="168481551" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:695fa457f646bd987be0a236/266134554aa70e4847482413684c09ef86c4d4f51e5605f7dd6a52e5e7f56250"/>
-        </item>
-        <item>
-            <guid isPermalink="false">13332626251</guid>
-            <link>https://www.dr.dk/lyd/p3/balalajka/balalajka/lifehacks-til-at-holde-sig-vaagen-13332626251</link>
-            <title>Lifehacks til at holde sig vågen</title>
-            <description>VM er i fuld sving, og det har allerede ramt Jens Malthe hårdt. For spilletidspunkterne ligger som regel midt om natten. Så hvordan kan man se lidt bold OG tage på arbejde, frisk som en havørn? Jens Malthe får en masse forrygende tips af jer lyttere. Mathilde er desværre syg i dag, men heldigvis har Jens Malthe i stedet fået selskab af Mads Læbel, der har taget en god nyhed med til Jens Malthe og hans kropsbehåring.
-Det skal også handle om de bedste sparetips til køreferien. For DR har lavet en artikel med 3 sparetips til køreferien. Casper Schrøder kommer i studiet og rater de tips. Og så endelig skal det handle om AI-bøger.
-Værter: Mads Læbel og Jens Malthe Næsby.</description>
-            <pubDate>Mon, 15 Jun 2026 16:03:00 +0200</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="168482127" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:695fa456f646bd987be0a220/996c9b9d323deb11d471e837fd1d2042b22bd9547dead738a5d6ec40301034cd"/>
         </item>
     </channel>
 </rss>

@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Mon, 14 Dec 2026 16:05:00 +0100</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 16:05:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -23,6 +23,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">11802610512</guid>
+            <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/tirsdag-15-december-2026-11802610512</link>
+            <title>Tirsdag 15. december 2026</title>
+            <description>Hvorfor er de nye EU-regler om erstatning til bankkunder utilstrækkelige? Hvad er Dunesday - og hvor vildt bliver det? Hvordan vil de nye EU-regler hjælpe ofre for netsvindel?  
+Dagens værter: Ole Brink og Bjarne Steensbeck.</description>
+            <pubDate>Tue, 15 Dec 2026 16:05:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:50:04</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="158512724" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a7f01640c48a499331eb5fc/0117ab7f86d42b520e15f3f7a7bf07c0dd3c5339f66b195e74ff8d81e9e6b4c4"/>
+        </item>
         <item>
             <guid isPermalink="false">11802610511</guid>
             <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/mandag-14-december-2026-11802610511</link>
@@ -1665,19 +1678,6 @@ Dagens værter: August Stenbroen og Søren Carlsen.</description>
             <itunes:duration>01:50:01</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="158425659" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69d3cd3ddd0827d72dcd2854/2e0ae9c82d3bc788885c04a085a44434ea3e9ab04377459b44efc4b9d43f6fbc"/>
-        </item>
-        <item>
-            <guid isPermalink="false">11802610255</guid>
-            <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/fredag-19-juni-2026-11802610255</link>
-            <title>Fredag 19. juni 2026</title>
-            <description>Er De Radikale klar til at føre "den strammeste udlændingepolitik nogensinde"? Er vi blevet klogere på den nye våbenhvile mellem USA og Iran? Hvorfor er det fair at datacentre skal placeres bagerst i køen?
-Dagens vært: Thomas Tjaerandsen.</description>
-            <pubDate>Fri, 19 Jun 2026 16:05:00 +0200</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:50:03</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="158486824" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69d3cd37dd0827d72dcd27da/47c297f245ac8522e65157a29ef64292f092b2542dfcdf683df1e42a7f8f2747"/>
         </item>
     </channel>
 </rss>
