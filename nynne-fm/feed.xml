@@ -9,7 +9,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Wed, 16 Dec 2026 18:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 18:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -24,6 +24,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">13332621514</guid>
+            <link>https://www.dr.dk/lyd/p3/nynne-fm/nynne-fm/aarets-sidste-ugens-sejeste-13332621514</link>
+            <title>Årets sidste Ugens Sejeste</title>
+            <description>På Nynne FM får musikken sin fulde båndbredde. Vær med, når Nynne Givskov inviterer dig tættere på de sange, vi elsker, dem vi ikke kan slippe, og dem vi ikke helt forstår endnu. Programmet er hjemstedet for Danmarks Sejeste Playliste - og hver uge kan du være med til at bestemme, hvordan den lyder!
+Nynne FM - én frekvens, den vigtigste musik!</description>
+            <pubDate>Thu, 17 Dec 2026 18:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="168481612" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c298c7b148e5451e2a5c9/f45bad5608dbda8c618e94f94da7da8bcdf0738fc23fd687e431d6236eae9eb3"/>
+        </item>
         <item>
             <guid isPermalink="false">13332621513</guid>
             <link>https://www.dr.dk/lyd/p3/nynne-fm/nynne-fm/best-of-2026-13332621513</link>
@@ -205,19 +218,6 @@ Nynne FM - én frekvens, den vigtigste musik!</description>
             <itunes:duration>01:57:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="168481589" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c29953c744b7aa3d4253c/ec0072f8ba20852b6f82493e5e2f579c0f299768f741e353dbaccd180bb85577"/>
-        </item>
-        <item>
-            <guid isPermalink="false">13332621473</guid>
-            <link>https://www.dr.dk/lyd/p3/nynne-fm/nynne-fm/hvem-skal-lave-den-nye-bond-sang-13332621473</link>
-            <title>Hvem skal lave den nye Bond-sang?</title>
-            <description>På Nynne FM får musikken sin fulde båndbredde. Vær med, når Nynne Givskov inviterer dig tættere på de sange, vi elsker, dem vi ikke kan slippe, og dem vi ikke helt forstår endnu. Programmet er hjemstedet for Danmarks Sejeste Playliste - og hver uge kan du være med til at bestemme, hvordan den lyder!
-Nynne FM - én frekvens, den vigtigste musik!</description>
-            <pubDate>Wed, 18 Nov 2026 18:03:00 +0100</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="168482165" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c29957b148e5451e2a69f/fadcdcc2cf556af309d34910fc61ecea2b4c5c8a6ffc6e8f6ca42eebba0d7596"/>
         </item>
     </channel>
 </rss>
