@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Fri, 18 Dec 2026 09:30:00 +0100</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 17:30:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -23,6 +23,30 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">14032617515</guid>
+            <link>https://www.dr.dk/lyd/p4esbjerg/p4-esbjerg-regionale-nyheder/p4-esbjerg-regionale-nyheder/seneste-nyt-kl-17-30-14032617515</link>
+            <title>Seneste nyt kl. 17:30</title>
+            <description>Seneste nyt kl. 17:30</description>
+            <pubDate>Fri, 18 Dec 2026 17:30:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>00:03:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="4321321" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a043768a8168ae8ece17f27/8976ef1f08223f1afe6d7d3a7547957ed7d5388f450f0a38b29a02d36565d3f5"/>
+        </item>
+        <item>
+            <guid isPermalink="false">14032616515</guid>
+            <link>https://www.dr.dk/lyd/p4esbjerg/p4-esbjerg-regionale-nyheder/p4-esbjerg-regionale-nyheder/seneste-nyt-kl-16-30-14032616515</link>
+            <title>Seneste nyt kl. 16:30</title>
+            <description>Seneste nyt kl. 16:30</description>
+            <pubDate>Fri, 18 Dec 2026 16:30:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>00:03:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="4321897" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a043610a8168ae8ece16611/0614a2055f337fb71402f7aa01a424399ef8c4158802e7bf6abadf48a360e513"/>
+        </item>
         <item>
             <guid isPermalink="false">14032609515</guid>
             <link>https://www.dr.dk/lyd/p4esbjerg/p4-esbjerg-regionale-nyheder/p4-esbjerg-regionale-nyheder/seneste-nyt-kl-09-30-14032609515</link>
