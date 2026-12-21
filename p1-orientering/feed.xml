@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Fri, 18 Dec 2026 16:05:00 +0100</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 16:05:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -23,6 +23,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">11802610521</guid>
+            <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/mandag-21-december-2026-11802610521</link>
+            <title>Mandag 21. december 2026</title>
+            <description>Hvad er problemet med DBU og Novo's samarbejde? Hvad er det for en gruppe unge konservative, som har set sig sure på vicepræsident JD Vance? Hvad er afgørende for, at byretten i dag giver en dom til en 23-årig mand på 14 år for terrorisme?
+Dagens vært: Søren Carlsen.</description>
+            <pubDate>Mon, 21 Dec 2026 16:05:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:50:02</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="158473017" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a7f012a2e60e1edf82e7334/1116b79c3458f34619d1d4101428da2ff5b4fbaf45092eb247a563afbd499c86"/>
+        </item>
         <item>
             <guid isPermalink="false">11802610515</guid>
             <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/fredag-18-december-2026-11802610515</link>
@@ -1665,19 +1678,6 @@ Dagens værter: Julie Toft og August Stenbroen.</description>
             <itunes:duration>01:50:03</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="158475309" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69d3cd39dd0827d72dcd2800/b505341d261f722b682c32092a9b48c4b5daae051223c5b45a6af220d1e15bf2"/>
-        </item>
-        <item>
-            <guid isPermalink="false">11802610264</guid>
-            <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/torsdag-25-juni-2026-11802610264</link>
-            <title>Torsdag 25. juni 2026</title>
-            <description>Hvilke traditioner fra andre kulturer er ideelle til weekendens hedebølge? Hvad skal der gøres ved affaldet i skovene? Hvad er status på situationen i Venezuela?
-Dagens værter: Ole Brink og August Stenbroen.</description>
-            <pubDate>Thu, 25 Jun 2026 16:05:00 +0200</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:50:03</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="158475901" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69d3cd37dd0827d72dcd27e8/f9c731a37c681c11d4fcbe93d3b552ba4f2c42ea32c45c1c3357affa0b36343b"/>
         </item>
     </channel>
 </rss>
