@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Sat, 19 Dec 2026 22:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 21:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -23,6 +23,20 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">13652690517</guid>
+            <link>https://www.dr.dk/lyd/p4/foer-natten-paa-p4/foer-natten-paa-p4-2026/soendag-20-december-2026-13652690517</link>
+            <title>Søndag 20. december 2026</title>
+            <description>Dit radiofoniske klap på skulderen. Vi siger tak for i dag med god karma og masser af den bedste musik til døgnets sidste timer.
+Vært: Sofie Borbiconi.
+www.dr.dk/lyd/p4</description>
+            <pubDate>Sun, 20 Dec 2026 21:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>02:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="254882085" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:693ad07db73064306f38e15f/954e7ba8443359d7d63930eecf32c67c0874b13214687956d6d5a67bda1784cf"/>
+        </item>
         <item>
             <guid isPermalink="false">13652690516</guid>
             <link>https://www.dr.dk/lyd/p4/foer-natten-paa-p4/foer-natten-paa-p4-2026/loerdag-19-december-2026-13652690516</link>
@@ -64,20 +78,6 @@ www.dr.dk/lyd/p4</description>
             <itunes:duration>00:57:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="82082080" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:693ad06aaf5ce965642d3a7c/b51100771b76b66d8db3212e1ae3cafdef0713748f8ec95844040498e67845a8"/>
-        </item>
-        <item>
-            <guid isPermalink="false">13652690513</guid>
-            <link>https://www.dr.dk/lyd/p4/foer-natten-paa-p4/foer-natten-paa-p4-2026/onsdag-16-december-2026-13652690513</link>
-            <title>Onsdag 16. december 2026</title>
-            <description>Dit radiofoniske klap på skulderen. Vi siger tak for i dag med god karma og masser af den bedste musik til døgnets sidste timer.
-Vært: Stine Bram.
-www.dr.dk/lyd/p4</description>
-            <pubDate>Wed, 16 Dec 2026 23:03:00 +0100</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>00:57:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="82082080" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:693ad063af5ce965642d399c/08c7bbb8212136d1f44a830d4a85ea9da826711dc2669526f3ee451003a41ff1"/>
         </item>
     </channel>
 </rss>
