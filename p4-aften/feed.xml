@@ -9,7 +9,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Thu, 24 Dec 2026 17:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 18:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -25,6 +25,20 @@ Genudgivet RSS-feed.</description>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
         <item>
+            <guid isPermalink="false">13652670525</guid>
+            <link>https://www.dr.dk/lyd/p4/p4-aften/p4-aften-2026/fredag-25-december-2026-13652670525</link>
+            <title>Fredag 25. december 2026</title>
+            <description>Samarbejde er nøgleordet i P4 Aften. For det er her, P4's lyttere supplerer playlisten, så programmet bliver et fælles projekt. Underholdende lytterhistorier, gode og overraskende sangvalg og ikke mindst P4's fantastiske musik udgør og skaber P4 Aften.
+Vært: Louise Dreisig.
+www.dr.dk/lyd/p4</description>
+            <pubDate>Fri, 25 Dec 2026 18:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>03:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="341282162" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6b041392bc79ec513f68b4ac/1a6298ffcf767ee8c55985805ec33b2c5e70de38646e8773c51396b0d3ab7b40"/>
+        </item>
+        <item>
             <guid isPermalink="false">13652670524</guid>
             <link>https://www.dr.dk/lyd/p4/p4-aften/p4-aften-2026/torsdag-24-december-2026-13652670524</link>
             <title>Torsdag 24. december 2026</title>
@@ -37,20 +51,6 @@ www.dr.dk/lyd/p4</description>
             <itunes:duration>04:57:00</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="427682162" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6b04135fbc79ec513f68b294/60d958c07dcb3a602b18526c454eb4a189c0806aa364e04077365626291b1e87"/>
-        </item>
-        <item>
-            <guid isPermalink="false">13652670521</guid>
-            <link>https://www.dr.dk/lyd/p4/p4-aften/p4-aften-2026/mandag-21-december-2026-13652670521</link>
-            <title>Mandag 21. december 2026</title>
-            <description>Samarbejde er nøgleordet i P4 Aften. For det er her, P4's lyttere supplerer playlisten, så programmet bliver et fælles projekt. Underholdende lytterhistorier, gode og overraskende sangvalg og ikke mindst P4's fantastiske musik udgør og skaber P4 Aften.
-Vært: Louise Dreisig.
-www.dr.dk/lyd/p4</description>
-            <pubDate>Mon, 21 Dec 2026 18:05:00 +0100</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>03:55:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="338402162" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6b0412f0bc79ec513f68ae13/3baf54e28789ebae02baa12c29474b772f9be315d0f6af2c79aea5d4dda3e06e"/>
         </item>
     </channel>
 </rss>
