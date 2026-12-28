@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Wed, 23 Dec 2026 16:05:00 +0100</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 16:05:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -23,6 +23,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">11802610531</guid>
+            <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/mandag-28-december-2026-11802610531</link>
+            <title>Mandag 28. december 2026</title>
+            <description>Hvad kan angrebet på Cuba betyde for NATO og de europæiske allierede? Hvad siger angrebet på Cuba om USA's prioriteter lige nu? Hvor står det cubansk-amerikanske forhold i dag?
+Dagens vært: Jan Falkentoft.</description>
+            <pubDate>Mon, 28 Dec 2026 16:05:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:50:01</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="158432070" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a7f012a2e60e1edf82e7354/71b9b8ccc424c4d97d8ce85f406a6fbe96b5fb5c0b8ab005cb8b27dcecea833c"/>
+        </item>
         <item>
             <guid isPermalink="false">11802610523</guid>
             <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/onsdag-23-december-2026-11802610523</link>
@@ -1639,19 +1652,6 @@ Dagens vært: Thomas Tjaerandsen.</description>
             <itunes:duration>01:50:02</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="158462523" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69fc52df90091f11f7c35bfb/1acb743a5389c1bbf690af44e5a8c98b8ac5db851818beb5c893a191d84609b1"/>
-        </item>
-        <item>
-            <guid isPermalink="false">11802610274</guid>
-            <link>https://www.dr.dk/lyd/p1/p1-orientering/p1-orientering-2026/torsdag-2-juli-2026-11802610274</link>
-            <title>Torsdag 2. juli 2026</title>
-            <description>Hvad er formålet mellem Lars Løkke Rasmussen og Kinas udenrigsminister Wang Yi? Hvorfor skal der være en præst i Folketinget? Hvorfor er en satirisk Trump-skulptur ikke velkommen til Rebildfesten?  
-Dagens vært: Thomas Tjaerandsen.</description>
-            <pubDate>Thu, 02 Jul 2026 16:05:00 +0200</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:50:02</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="158463778" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:69fc52df2b1870316de2a96a/b5e8490bc64ef43882f3986c2b87ce10dbad6dd1a8b2087fb3d51c48c0bb7751"/>
         </item>
     </channel>
 </rss>
