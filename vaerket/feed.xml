@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Wed, 30 Dec 2026 11:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 11:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -23,6 +23,20 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">12422661534</guid>
+            <link>https://www.dr.dk/lyd/p2/vaerket/vaerket-2026/hisaishis-harpekoncert-12422661534</link>
+            <title>Hisaishis Harpekoncert</title>
+            <description>Nyd et længere stykke klassisk musik i sin helhed. 
+Joe Hisaishi: Harpekoncert. Emmanuel Ceysson, harpe. Royal Philharmonic Orchestra. Dirigent: Joe Hisaishi. 
+Vært: Helle Kristensen.</description>
+            <pubDate>Thu, 31 Dec 2026 11:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>00:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="82081537" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6a0c13dc7b148e5451e1adf9/719eedfc6574739755020bc4143cf13a31a6e30f910ca91444e434137532b1bb"/>
+        </item>
         <item>
             <guid isPermalink="false">12422661533</guid>
             <link>https://www.dr.dk/lyd/p2/vaerket/vaerket-2026/albeniz-spanske-suite-12422661533</link>
