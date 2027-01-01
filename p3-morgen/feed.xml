@@ -8,7 +8,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Thu, 31 Dec 2026 07:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 07:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -23,5 +23,18 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">13332712535</guid>
+            <link>https://www.dr.dk/lyd/p3/p3-morgen/p3-morgen/fredag-1-januar-2027-13332712535</link>
+            <title>Fredag 1. januar 2027</title>
+            <description>Giver dig dagens vigtigste historier i godt selskab og med god musik.
+Værter: Inge Thorup og Kasper Reippurt.</description>
+            <pubDate>Fri, 01 Jan 2027 07:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>02:57:00</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="254882018" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6b082039ff48c8cdabb855de/cbc0924e1e26553b4a598e1df74e5eff28df7a292a2f39646dd39b766d275ad2"/>
+        </item>
     </channel>
 </rss>
