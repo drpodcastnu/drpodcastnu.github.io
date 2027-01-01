@@ -10,7 +10,7 @@ Genudgivet RSS-feed.</description>
         <language>da</language>
         <copyright>DR</copyright>
         <managingEditor>no-reply@drpodcast.nu</managingEditor>
-        <lastBuildDate>Thu, 31 Dec 2026 16:03:00 +0100</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 16:03:00 +0100</lastBuildDate>
         <itunes:explicit>no</itunes:explicit>
         <itunes:author>DR</itunes:author>
         <itunes:owner>
@@ -25,6 +25,19 @@ Genudgivet RSS-feed.</description>
         </image>
         <itunes:category>News</itunes:category>
         <media:restriction relationship="allow" type="country">dk</media:restriction>
+        <item>
+            <guid isPermalink="false">15452736535</guid>
+            <link>https://www.dr.dk/lyd/p5/stjernestoev/stjernestoev/fredag-1-januar-2027-15452736535</link>
+            <title>Fredag 1. januar 2027</title>
+            <description>Når året går på hæld, tænder Stjernestøv for nytårsmusikken - og historierne bag. Vi springer fra stjerne til stjerne og fra årti til årti i en musikalsk kavalkade af store hits, overraskende perler og sange, der har lydt ved årets sidste fest. 
+Med bobler i glasset, forventning i luften og værten som musikalsk guide ser vi tilbage på de toner, der satte præg på året - og skåler for alt det, der venter.</description>
+            <pubDate>Fri, 01 Jan 2027 16:03:00 +0100</pubDate>
+            <explicit>no</explicit>
+            <itunes:author>DR</itunes:author>
+            <itunes:duration>01:53:04</itunes:duration>
+            <media:restriction relationship="allow" type="country">dk</media:restriction>
+            <enclosure length="162824700" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6b21140de4567187d0558376/b286b7b16b8d92561e71c13a4cdf844427360b25abcad80311de6e9455bc9a6c"/>
+        </item>
         <item>
             <guid isPermalink="false">15452636534</guid>
             <link>https://www.dr.dk/lyd/p5/stjernestoev/stjernestoev/torsdag-31-december-2026-15452636534</link>
@@ -63,19 +76,6 @@ Med bobler i glasset, forventning i luften og værten som musikalsk guide ser vi
             <itunes:duration>01:44:06</itunes:duration>
             <media:restriction relationship="allow" type="country">dk</media:restriction>
             <enclosure length="149916540" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6aff057fbc79ec513f2ef809/f2aa32457a233e0296721ab1e47a72e90fb7749fc3e8837246a1e6ea07178834"/>
-        </item>
-        <item>
-            <guid isPermalink="false">15452636531</guid>
-            <link>https://www.dr.dk/lyd/p5/stjernestoev/stjernestoev/mandag-28-december-2026-15452636531</link>
-            <title>Mandag 28. december 2026</title>
-            <description>Når året går på hæld, tænder Stjernestøv for nytårsmusikken - og historierne bag. Vi springer fra stjerne til stjerne og fra årti til årti i en musikalsk kavalkade af store hits, overraskende perler og sange, der har lydt ved årets sidste fest. 
-Med bobler i glasset, forventning i luften og værten som musikalsk guide ser vi tilbage på de toner, der satte præg på året - og skåler for alt det, der venter.</description>
-            <pubDate>Mon, 28 Dec 2026 16:05:00 +0100</pubDate>
-            <explicit>no</explicit>
-            <itunes:author>DR</itunes:author>
-            <itunes:duration>01:44:00</itunes:duration>
-            <media:restriction relationship="allow" type="country">dk</media:restriction>
-            <enclosure length="149782332" type="audio/mpeg" url="https://api.dr.dk/radio/v1/assetlinks/urn:dr:radio:episode:6aff0580a07f3d45f4d0459c/78fba513f5ecbae73156aa2fa5d67e87e5baf9df5ea97395c2774949f825d428"/>
         </item>
     </channel>
 </rss>
